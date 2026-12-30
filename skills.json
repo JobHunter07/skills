@@ -1,0 +1,78 @@
+{
+  "name": "jobhunter07-skills",
+  "count": 12,
+  "skills": [
+    {
+      "name": "jobhunter07-blog-post",
+      "description": "Write and publish JobHunter07 blog posts to house spec. Use for Building In Public, release notes, and any blog content.",
+      "category": "content",
+      "path": "skills/jobhunter07-blog-post/SKILL.md"
+    },
+    {
+      "name": "jobhunter07-clarity-loop",
+      "description": "Run the Microsoft Clarity frustration-signal auto loop for Hunt/Bounty. Use for Clarity recordings, rage/dead clicks, session findings.",
+      "category": "analytics",
+      "path": "skills/jobhunter07-clarity-loop/SKILL.md"
+    },
+    {
+      "name": "jobhunter07-deploy-e2e",
+      "description": "Deploy JobHunter07 sites safely: Playwright gate, single-purpose commits, E2E live verification. Use for every deploy to any JobHunter07 site.",
+      "category": "engineering",
+      "path": "skills/jobhunter07-deploy-e2e/SKILL.md"
+    },
+    {
+      "name": "jobhunter07-design-system",
+      "description": "Apply the JobHunter07 design system: six-systems spec, sage/burnt-orange, DM Serif/Sans, Material Symbols Rounded, motion tokens, ADD-friendly one-thing-per-screen UI. Use for any JobHunter07 UI, mock, Storybook story, or visual change.",
+      "category": "design",
+      "path": "skills/jobhunter07-design-system/SKILL.md"
+    },
+    {
+      "name": "jobhunter07-matching",
+      "description": "Implement or explain JobHunter07 One-and-Done Matching: five hard gates, 0-100 Fit Score, never-want, Self-Declared vs verified skills. Use for Hunt/Bounty matching, cards, Range.",
+      "category": "product",
+      "path": "skills/jobhunter07-matching/SKILL.md"
+    },
+    {
+      "name": "jobhunter07-mcp-tools",
+      "description": "Add or change JobHunter07 MCP tools. Use for mcp.jobhunter07.com, agent front door, imports.",
+      "category": "ai-agents",
+      "path": "skills/jobhunter07-mcp-tools/SKILL.md"
+    },
+    {
+      "name": "jobhunter07-og-media",
+      "description": "Create and debug JobHunter07 OG/Twitter cards, including the X card-cache trap. Use when tweeting/sharing any JobHunter07 link or changing share media.",
+      "category": "marketing",
+      "path": "skills/jobhunter07-og-media/SKILL.md"
+    },
+    {
+      "name": "jobhunter07-qa-journeys",
+      "description": "QA JobHunter07 with visual compare and A-to-Z user-journey tests. Use before calling any feature/fix done, before deploy, and after deploy.",
+      "category": "testing",
+      "path": "skills/jobhunter07-qa-journeys/SKILL.md"
+    },
+    {
+      "name": "jobhunter07-recruiter-outreach",
+      "description": "Recruiter/Bounty outreach for JobHunter07 with stop-all-emails guardrails. Use before drafting or sending any recruiter email.",
+      "category": "marketing",
+      "path": "skills/jobhunter07-recruiter-outreach/SKILL.md"
+    },
+    {
+      "name": "jobhunter07-settings-db",
+      "description": "JobHunter07 settings architecture: all values in settings + database, never hard-coded. Use when adding any configurable value, default, price, label, or limit.",
+      "category": "engineering",
+      "path": "skills/jobhunter07-settings-db/SKILL.md"
+    },
+    {
+      "name": "jobhunter07-support-tickets",
+      "description": "Work JobHunter07 Support tickets and the Admin Help drawer. Use for support.jobhunter07.com, ticket types, reply flow, 48h clock.",
+      "category": "support",
+      "path": "skills/jobhunter07-support-tickets/SKILL.md"
+    },
+    {
+      "name": "jobhunter07-theme-packs",
+      "description": "Build and debug JobHunter07 self-contained theme packs, per-site selection, screenshot thumbnails, and A/B experiments. Use for themes hub, blog packs, Admin Themes.",
+      "category": "design",
+      "path": "skills/jobhunter07-theme-packs/SKILL.md"
+    }
+  ]
+}
